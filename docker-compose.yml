@@ -1,0 +1,11 @@
+services:
+  habits:
+    build: .
+    ports:
+      - "8080:8080"
+    volumes:
+      - habits-data:/app
+    restart: unless-stopped
+
+volumes:
+  habits-data:

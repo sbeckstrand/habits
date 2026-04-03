@@ -1,0 +1,26 @@
+# SQLite database (created automatically on first run)
+*.db
+*.db-wal
+*.db-shm
+
+# Go
+backend/habits
+backend/seed
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Env files
+.env
+.env.local
