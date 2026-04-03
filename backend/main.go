@@ -30,7 +30,10 @@ var db *sql.DB
 
 func main() {
 	var err error
-	db, err = sql.Open("sqlite", "./habits.db")
+	if err := os.MkdirAll("./data", 0755); err != nil {
+		log.Fatal(err)
+	}
+	db, err = sql.Open("sqlite", "./data/habits.db")
 	if err != nil {
 		log.Fatal(err)
 	}
